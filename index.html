@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduScore AI | Student Grade Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <h1>🎓 EduScore AI</h1>
+
+        <p class="subtitle">
+            Analyze your academic performance instantly
+        </p>
+
+        <!-- Input -->
+
+        <div class="input-section">
+
+            <label for="marks">
+                Enter Your Marks (0 - 100)
+            </label>
+
+            <input
+                type="number"
+                id="marks"
+                placeholder="Example : 92"
+                min="0"
+                max="100"
+            >
+
+            <button id="calculateBtn">
+                📊 Analyze Result
+            </button>
+
+        </div>
+
+        <!-- Result Card -->
+
+        <div class="result-card">
+
+            <h2>Your Result</h2>
+
+            <div class="grade-box">
+
+                <h3 id="grade">
+                    -
+                </h3>
+
+            </div>
+
+            <div class="status-box">
+
+                <p id="status">
+                    Waiting for Result...
+                </p>
+
+            </div>
+
+            <div class="performance">
+
+                <h3 id="performance">
+                    —
+                </h3>
+
+            </div>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress-section">
+
+            <div class="progress-title">
+
+                <span>Performance</span>
+
+                <span id="percentage">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progress"></div>
+
+            </div>
+
+        </div>
+
+        <!-- Grade Scale -->
+
+        <div class="grade-table">
+
+            <h2>📚 Grade Scale</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Marks</th>
+
+                    <th>Grade</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>90 - 100</td>
+
+                    <td>A ⭐</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>75 - 89</td>
+
+                    <td>B 🌟</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>60 - 74</td>
+
+                    <td>C 👍</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Below 60</td>
+
+                    <td>D 📚</td>
+
+                </tr>
+
+            </table>
+
+    
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

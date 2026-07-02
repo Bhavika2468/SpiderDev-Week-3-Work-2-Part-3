@@ -1,0 +1,522 @@
+/* ===============================
+   RESET
+=============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===============================
+   BODY
+=============================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 15px;
+
+    background:#070b1a;
+
+    overflow-x:hidden;
+
+}
+
+/* ===============================
+   ANIMATED BACKGROUND
+=============================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-1;
+
+    background:
+
+    radial-gradient(circle at 15% 20%,rgba(168,85,247,.28),transparent 35%),
+
+    radial-gradient(circle at 85% 25%,rgba(34,211,238,.24),transparent 35%),
+
+    radial-gradient(circle at 50% 80%,rgba(244,114,182,.18),transparent 35%);
+
+    filter:blur(70px);
+
+    animation:floatBg 10s ease-in-out infinite alternate;
+
+}
+
+@keyframes floatBg{
+
+    from{
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        transform:translateY(20px);
+
+    }
+
+}
+
+/* ===============================
+   CONTAINER
+=============================== */
+
+.container{
+
+    width:900px;
+
+    max-width:100%;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.07);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+
+    0 0 30px rgba(34,211,238,.15),
+
+    0 0 50px rgba(168,85,247,.12);
+
+}
+
+/* ===============================
+   HEADER
+=============================== */
+
+h1{
+
+    text-align:center;
+
+    color:#22d3ee;
+
+    font-size:42px;
+
+    text-shadow:0 0 15px rgba(34,211,238,.35);
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#d1d5db;
+
+    margin-top:10px;
+
+    margin-bottom:35px;
+
+}
+
+/* ===============================
+   INPUT SECTION
+=============================== */
+
+.input-section{
+
+    text-align:center;
+
+}
+
+.input-section label{
+
+    display:block;
+
+    color:white;
+
+    margin-bottom:15px;
+
+    font-weight:500;
+
+}
+
+input{
+
+    width:250px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    text-align:center;
+
+    outline:none;
+
+    background:rgba(255,255,255,.1);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.3s;
+
+}
+
+input:focus{
+
+    border:1px solid #22d3ee;
+
+    box-shadow:0 0 15px rgba(34,211,238,.35);
+
+}
+
+button{
+
+    display:block;
+
+    margin:25px auto;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#22d3ee,#8b5cf6);
+
+    transition:.3s;
+
+    box-shadow:0 0 18px rgba(34,211,238,.25);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.04);
+
+}
+
+/* ===============================
+   RESULT CARD
+=============================== */
+
+.result-card{
+
+    margin-top:35px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    text-align:center;
+
+}
+
+.result-card h2{
+
+    color:#a78bfa;
+
+}
+
+.grade-box{
+
+    margin:30px 0;
+
+}
+
+#grade{
+
+    font-size:90px;
+
+    color:#22d3ee;
+
+    transition:.3s;
+
+}
+
+.status-box{
+
+    margin-bottom:15px;
+
+}
+
+#status{
+
+    font-size:28px;
+
+    font-weight:600;
+
+    color:white;
+
+}
+
+#performance{
+
+    color:#facc15;
+
+    font-size:24px;
+
+}
+
+/* ===============================
+   PROGRESS BAR
+=============================== */
+
+.progress-section{
+
+    margin-top:35px;
+
+}
+
+.progress-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.progress-bar{
+
+    height:20px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+#progress{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:30px;
+
+    transition:1s;
+
+    background:linear-gradient(90deg,#22d3ee,#8b5cf6);
+
+}
+
+/* ===============================
+   GRADE TABLE
+=============================== */
+
+.grade-table{
+
+    margin-top:40px;
+
+}
+
+.grade-table h2{
+
+    color:#22d3ee;
+
+    margin-bottom:15px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#8b5cf6;
+
+    color:white;
+
+}
+
+td,th{
+
+    padding:15px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    text-align:center;
+
+    color:white;
+
+}
+
+tr:hover{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+/* ===============================
+   FEATURES
+=============================== */
+
+.features{
+
+    margin-top:35px;
+
+}
+
+.features h2{
+
+    color:#22d3ee;
+
+    margin-bottom:15px;
+
+}
+
+.features ul{
+
+    padding-left:22px;
+
+}
+
+.features li{
+
+    color:#ddd;
+
+    margin:8px 0;
+
+}
+
+/* ===============================
+   GRADE COLORS
+=============================== */
+
+.gradeA{
+
+    color:#22c55e !important;
+
+}
+
+.gradeB{
+
+    color:#3b82f6 !important;
+
+}
+
+.gradeC{
+
+    color:#facc15 !important;
+
+}
+
+.gradeD{
+
+    color:#ef4444 !important;
+
+}
+
+/* ===============================
+   POP ANIMATION
+=============================== */
+
+.pop{
+
+    animation:pop .4s;
+
+}
+
+@keyframes pop{
+
+    0%{
+
+        transform:scale(.7);
+
+    }
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+
+@media(max-width:768px){
+
+.container{
+
+    padding:25px;
+
+}
+
+h1{
+
+    font-size:34px;
+
+}
+
+#grade{
+
+    font-size:70px;
+
+}
+
+input{
+
+    width:100%;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+.progress-title{
+
+    font-size:14px;
+
+}
+
+}
